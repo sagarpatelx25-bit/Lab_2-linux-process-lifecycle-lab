@@ -1,0 +1,4 @@
+*.html linguist-documentation
+scripts/build_html_doc.py linguist-documentation
+scripts/generate_pdf_guide.py linguist-documentation
+scripts/generate_raw_terminal_screenshots.py linguist-documentation
