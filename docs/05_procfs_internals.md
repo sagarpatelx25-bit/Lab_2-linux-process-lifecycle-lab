@@ -27,6 +27,6 @@ cat /proc/self/status | grep -E "VmSize|VmRSS|VmData|VmStk"
 ```
 
 * **`VmSize`**: Total virtual memory size allocated to the process address space.
-* **`VmRSS`**: Resident Set Size — the actual physical RAM currently occupied by the process.
+* **`VmRSS`**: Resident Set Size - the actual physical RAM currently occupied by the process.
 * **`VmData`**: Virtual memory dedicated to the data segment (`.data` and `.bss`).
 * **`VmStk`**: Virtual memory dedicated to the stack segment.

@@ -1,5 +1,5 @@
 # Lab 2: Investigating Process Lifecycles and OS Interaction
-## Comprehensive Step-by-Step Technical Documentation
+## Lab Notes and Documentation
 
 **Course:** ST5039CMD Programming and Operating System  
 **Topic:** Process Layout, Virtual Memory & OS Loading (Lecture 2 & Lab 2)  
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Executive Summary & Lab Summarization (LAB 2)
+## Lab 2 Summary
 
 ### 1. Lab Purpose & Overview
 The execution of software within a modern operating system relies fundamentally on process isolation, lifecycle management, virtual address space partitioning, and inter-process communication. In **Lab 2**, we explore how the Linux kernel transitions a dormant binary executable on disk into an active execution entity (a **process**) in RAM. We interact with kernel system calls (`getpid()`, `getppid()`), manage background jobs (`&`), observe execution states (`ps aux`), transmit standard I/O streams (`stdin`, `stdout`), and capture kernel termination exit status codes (`$?`).

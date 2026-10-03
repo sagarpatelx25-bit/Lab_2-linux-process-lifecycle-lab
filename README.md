@@ -7,18 +7,18 @@
 [![Documentation: HTML](https://img.shields.io/badge/Documentation-HTML%20Report-blue.svg)](Lab_2_Process_Lifecycles_Documentation.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A comprehensive systems laboratory investigating **Process Lifecycles**, **OS Program Loading (`fork` & `execve`)**, and **Process Virtual Memory Segments**, mapping directly to **Lecture 2 (A Process Layout & OS Loading)** and **Lab 2 (Investigating Process Lifecycles)**.
+My lab notes and C programs covering **Process Lifecycles**, **OS Program Loading (`fork` & `execve`)**, and **Process Virtual Memory Segments**, mapping directly to **Lecture 2 (A Process Layout & OS Loading)** and **Lab 2 (Investigating Process Lifecycles)**.
 
 ---
 
-## 📑 Lab Documentation Quick Links
+## Lab Documentation Quick Links
 * **Official PDF Step-by-Step Guide:** [Process_Lifecycles_Step_by_Step_Guide.pdf](Process_Lifecycles_Step_by_Step_Guide.pdf)
 * **Comprehensive Web Report:** [Lab_2_Process_Lifecycles_Documentation.html](Lab_2_Process_Lifecycles_Documentation.html)
 * **Technical Markdown Documentation:** [Lab_2_Process_Lifecycles_Documentation.md](Lab_2_Process_Lifecycles_Documentation.md)
 
 ---
 
-## 📌 Executive Summary & Lab Summarization (LAB 2)
+## Lab 2 Summary
 
 ### 1. Lab Purpose & High-Level Summary
 The primary objective of **Lab 2** is to explore the dynamic lifecycle of programs in execution. While a program binary is a passive file residing on disk (ELF format), a **process** is an active instance running in main memory (RAM). The operating system kernel manages this transition by provisioning dedicated virtual memory segments, assigning a unique **Process ID (PID)**, scheduling CPU execution, mediating standard input/output streams, and capturing the process's termination exit status code (`$?`).
@@ -54,7 +54,7 @@ The primary objective of **Lab 2** is to explore the dynamic lifecycle of progra
 
 ---
 
-## 🏗️ Architecture Overview: A Process in Memory
+## Architecture Overview: A Process in Memory
 
 ```
                       [ Source Code: .c ]
@@ -82,7 +82,7 @@ When a process is created, the OS organizes memory into different sections:
 
 ---
 
-## 🔬 Practical Lab Tasks Walkthrough
+## Practical Lab Tasks Walkthrough
 
 ### Task 1: The Long-Running Process
 
@@ -144,7 +144,7 @@ When a process is created, the OS organizes memory into different sections:
 
 ---
 
-## 🛠️ Build and Execution Commands
+## Build and Execution Commands
 
 ```bash
 # Compile all binaries into bin/
@@ -167,7 +167,7 @@ make clean
 
 ---
 
-## 📚 Technical Documentation Directory
+## Technical Documentation Directory
 - [Process Lifecycles Technical Documentation (Markdown)](Lab_2_Process_Lifecycles_Documentation.md)
 - [Process Lifecycles Technical Documentation (HTML)](Lab_2_Process_Lifecycles_Documentation.html)
 - [Official Step-by-Step PDF Guide](Process_Lifecycles_Step_by_Step_Guide.pdf)
@@ -180,5 +180,5 @@ make clean
 
 ---
 
-## 📄 License
+## License
 Released under the [MIT License](LICENSE).
